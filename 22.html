@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bread Journal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="22.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">The Bread Journal</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#history">History</a></li>
+                <li class="nav-item"><a class="nav-link" href="#varieties">Bread Varieties</a></li>
+                <li class="nav-item"><a class="nav-link" href="#process">Baking</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section id="home" class="hero text-center">
+    <div class="container">
+        <h1>The Wonderful World of Bread</h1>
+        <p>A journey through the history, science and art of breadmaking.</p>
+        <a href="#varieties" class="btn btn-primary">Explore Bread</a>
+    </div>
+</section>
+
+<section id="history" class="container py-5">
+    <h2 class="text-center mb-4">A Brief History of Bread</h2>
+    <p class="intro">
+        Bread is one of the oldest prepared foods in human history.
+        For thousands of years, people across different civilizations
+        have made bread using grains, water and simple techniques.
+        From ancient flatbreads to modern sourdough, bread has become
+        an important part of food cultures around the world.
+    </p>
+</section>
+
+<section id="varieties" class="container py-5">
+    <h2 class="text-center mb-4">Different Types of Bread</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="sourdough.jpg" class="card-img-top" alt="Sourdough bread">
+                <div class="card-body">
+                    <h5 class="card-title">Sourdough</h5>
+                    <p class="card-text">
+                        Naturally leavened bread made using a starter
+                        containing wild yeast and bacteria.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="baguette.jpg" class="card-img-top" alt="French baguette">
+                <div class="card-body">
+                    <h5 class="card-title">Baguette</h5>
+                    <p class="card-text">
+                        A long French bread known for its crisp crust
+                        and soft interior.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="focaccia.jpg" class="card-img-top" alt="Italian focaccia">
+                <div class="card-body">
+                    <h5 class="card-title">Focaccia</h5>
+                    <p class="card-text">
+                        An Italian flatbread made with olive oil,
+                        often topped with herbs and other ingredients.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="process" class="process py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">The Art of Breadmaking</h2>
+
+        <div class="row g-4">
+            <div class="col-md-3">
+                <h5>1. Mixing</h5>
+                <p>Flour, water, yeast and salt are combined to form dough.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>2. Kneading</h5>
+                <p>The dough is worked to develop its gluten structure.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>3. Fermentation</h5>
+                <p>Yeast produces gas, helping the dough rise and develop flavour.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>4. Baking</h5>
+                <p>The dough is baked until the crust forms and the interior sets.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container py-5">
+    <h2 class="text-center mb-4">The Basic Ingredients</h2>
+
+    <div class="row text-center g-3">
+        <div class="col-md-3">
+            <div class="ingredient">Flour</div>
+        </div>
+        <div class="col-md-3">
+            <div class="ingredient">Water</div>
+        </div>
+        <div class="col-md-3">
+            <div class="ingredient">Yeast</div>
+        </div>
+        <div class="col-md-3">
+            <div class="ingredient">Salt</div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="container py-5">
+    <h2 class="text-center mb-4">Get in Touch</h2>
+
+    <form class="contact-form mx-auto">
+        <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" id="name" class="form-control" placeholder="Your name" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" class="form-control" placeholder="Your email" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" class="form-control" rows="4" placeholder="Write a message"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</section>
+
+<footer class="text-center p-3">
+    <p class="mb-0">The Bread Journal | Exploring the World of Bread</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

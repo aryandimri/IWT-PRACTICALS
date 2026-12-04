@@ -1,0 +1,99 @@
+
+body {
+    font-family: Georgia, serif;
+    margin: 0;
+    background: #faf6ef;
+    color: #392b20;
+}
+
+.navbar {
+    background: #392b20;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.hero {
+    background: #e8d2b5;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 20px 0;
+}
+
+.btn-primary {
+    background: #8b572a;
+    border-color: #8b572a;
+}
+
+.btn-primary:hover {
+    background: #633c1d;
+    border-color: #633c1d;
+}
+
+h2 {
+    font-weight: bold;
+    color: #704522;
+}
+
+.intro {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.card {
+    height: 100%;
+    border: none;
+    background: #fffaf3;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.process {
+    background: #eee1ce;
+}
+
+.ingredient {
+    background: #e8d2b5;
+    padding: 25px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.contact-form {
+    max-width: 600px;
+}
+
+footer {
+    background: #392b20;
+    color: white;
+}
+
+@media (max-width: 576px) {
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}

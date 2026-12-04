@@ -1,0 +1,32 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+}
+
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+.profile {
+    background-color: white;
+    padding: 20px;
+    margin: 30px;
+}
+
+#student {
+    border: 2px solid black;
+}
+
+.info {
+    color: green;
+}
+
+a[target] {
+    color: red;
+}
+
+.profile p {
+    font-size: 18px;
+}

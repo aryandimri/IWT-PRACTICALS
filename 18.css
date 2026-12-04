@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background: green;
+}
+
+a {
+    color: blue;
+}
+
+a:hover {
+    color: red;
+}
+
+.text::before {
+    content: "★ ";
+    color: orange;
+}
+
+.text::after {
+    content: " ★";
+    color: orange;
+}
